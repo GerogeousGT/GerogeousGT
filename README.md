@@ -1,6 +1,28 @@
+# George
+
+Crisis psychologist in private practice. Building a practice from scratch — and the tech stack around it: websites, content, agentic systems, automation. Also growing as a vibe coder — learning to build and ship real tools with AI-assisted development (Claude Code).
+
+## Background
+
+- Licensed psychologist-consultant, focus on crisis and existential psychology. Core modalities: Gestalt therapy and existential therapy.
+- Before psychology — 15 years in fitness (personal trainer → fitness director → COO of a premium club) and Windows system administration.
+- That mix is why the technical side of the project gets built as systematically as a business process used to.
+
+## Projects
+
+**[phantom-content-pipeline](https://github.com/GerogeousGT/phantom-content-pipeline)** — an agentic content pipeline for a Telegram channel. Flow: research current studies → brief → draft post in the author's voice → edits → publish, with the system learning from edits over time. Currently implemented as Claude Code sub-agents, next step — automation on n8n/VPS.
+
+More to come — websites, Telegram bots, ads, everything for the practice. List grows as the work goes.
+
+## Stack
+
+Claude Code · Python · PowerShell · n8n (planned) · ChromaDB · Telegram Bot API · VPS/VPN
+
+---
+
 # Жорж
 
-Кризисный психолог-практик. Строю частную практику с нуля — и собираю под неё технический стек: сайты, контент, агентские системы, автоматизация.
+Кризисный психолог-практик. Строю практику с нуля — и собираю под неё технический стек: сайты, контент, агентские системы, автоматизация. Параллельно развиваюсь как вайб-кодер — учусь собирать и запускать рабочие инструменты с AI-ассистированной разработкой (Claude Code).
 
 ## Бэкграунд
 
